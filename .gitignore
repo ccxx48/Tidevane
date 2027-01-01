@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+# old preview captures kept locally, not part of the published docs
+/screenshots/
+src-tauri/target/
+src-tauri/src-tauri/
+src-tauri/gen/
+*.log
+.DS_Store
